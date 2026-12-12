@@ -6,7 +6,7 @@
     <title>Consulto — Privacy Policy</title>
     <meta
       name="description"
-      content="Privacy Policy for Consulto. Learn how Consulto collects, uses, secures, and lets you control your personal information."
+      content="Privacy Policy for Consulto. Learn how Consulto processes medical records on-device, protects cloud sync with end-to-end encryption, and keeps Apple Health data local."
     />
     <link rel="icon" type="image/png" href="../consulto-icon.png" />
     <link rel="apple-touch-icon" href="../consulto-icon.png" />
@@ -36,13 +36,13 @@
         <span class="legal-eyebrow">Legal Documentation</span>
         <h1>Privacy Policy</h1>
         <p class="legal-subtitle">
-          How Consulto handles your account details, consultation activity, and device information—written in plain language.
+          How Consulto keeps your medical records, vitals, medications, and consultation notes private—with on-device processing and end-to-end encryption.
         </p>
 
         <div class="legal-meta-row">
           <ul class="legal-metadata">
-            <li>Last Updated: December 7, 2026</li>
-            <li>Effective Date: December 7, 2026</li>
+            <li>Last Updated: December 12, 2026</li>
+            <li>Effective Date: December 12, 2026</li>
           </ul>
           <button type="button" class="legal-print-btn" data-print-policy>
             Print / Save PDF
@@ -55,16 +55,16 @@
       <nav class="legal-contents" aria-labelledby="contents-heading">
         <h2 id="contents-heading">On this page</h2>
         <ul>
-          <li><a href="#privacy-pledge">Our Privacy Pledge</a></li>
-          <li><a href="#information-we-collect">1. Information We Collect</a></li>
-          <li><a href="#how-we-use-info">2. How We Use Information</a></li>
-          <li><a href="#ai-and-automation">3. Automated &amp; Smart Features</a></li>
-          <li><a href="#security">4. Data Security &amp; Encryption</a></li>
-          <li><a href="#third-parties">5. Service Providers &amp; Sharing</a></li>
-          <li><a href="#retention-deletion">6. Data Retention &amp; Deletion</a></li>
-          <li><a href="#your-rights">7. Your Privacy Rights</a></li>
-          <li><a href="#international">8. International Transfers</a></li>
-          <li><a href="#children">9. Children&rsquo;s Privacy</a></li>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#principles">1. Privacy Principles</a></li>
+          <li><a href="#information-we-collect">2. Information We Collect</a></li>
+          <li><a href="#encryption-sync">3. Encryption &amp; Cloud Sync</a></li>
+          <li><a href="#how-we-use-info">4. How We Use Information</a></li>
+          <li><a href="#data-sharing">5. Sharing &amp; Third Parties</a></li>
+          <li><a href="#retention-deletion">6. Retention &amp; Deletion</a></li>
+          <li><a href="#children">7. Children&rsquo;s Privacy</a></li>
+          <li><a href="#security">8. Security</a></li>
+          <li><a href="#your-rights">9. Your Privacy Rights</a></li>
           <li><a href="#updates">10. Changes to This Policy</a></li>
           <li><a href="#contact">11. Contact Us</a></li>
         </ul>
@@ -73,167 +73,260 @@
       <article class="legal-article" id="policy" tabindex="-1" aria-label="Consulto Privacy Policy">
         <div class="legal-highlights" aria-label="Privacy highlights">
           <div>
-            <strong>No Data Selling</strong>
-            <span>We never sell or rent your personal information to advertisers or brokers.</span>
+            <strong>On-Device AI &amp; OCR</strong>
+            <span>OCR, Apple Intelligence extraction, and voice-to-visit transcription run locally on your iPhone.</span>
           </div>
           <div>
-            <strong>No Ad Tracking</strong>
-            <span>No cross-app advertising trackers or third-party ad networks.</span>
+            <strong>End-to-End Encrypted</strong>
+            <span>Synced records, visits, medications, and manual vitals use device-only Keychain keys.</span>
           </div>
           <div>
-            <strong>Encrypted Transit</strong>
-            <span>Protected in transit with TLS and safeguarded at rest.</span>
+            <strong>Apple Health Stays Local</strong>
+            <span>Imported Apple Health and Apple Watch vitals stay on your device and never sync to our cloud.</span>
           </div>
           <div>
-            <strong>Your Control</strong>
-            <span>Access, update, export, or delete your account anytime.</span>
+            <strong>No Ads or Data Selling</strong>
+            <span>We never sell your data, display third-party ads, or track you across apps or websites.</span>
           </div>
         </div>
 
-        <section id="privacy-pledge" aria-labelledby="privacy-pledge-heading">
-          <h2 id="privacy-pledge-heading">Our Privacy Pledge</h2>
+        <section id="overview" aria-labelledby="overview-heading">
+          <h2 id="overview-heading">Overview</h2>
           <p>
-            At <strong>Consulto</strong> (&ldquo;Consulto&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), your trust is core to our product. We collect only the information needed to operate, secure, and improve the Consulto application and related services (collectively, the &ldquo;Service&rdquo;).
+            <strong>Consulto</strong> (&ldquo;Consulto&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) is built to help you organize your medical records, track vitals, manage medications, and prepare for doctor consultations while keeping your sensitive health information under your control.
           </p>
           <p>
-            We do not sell your personal data, display third-party behavioral advertising, or share your private consultation content with unrelated third parties for marketing purposes.
+            This Privacy Policy explains what information Consulto accesses, how it is processed and stored, how end-to-end encryption protects your data, and what choices and rights you have.
           </p>
+        </section>
+
+        <section id="principles" aria-labelledby="principles-heading">
+          <h2 id="principles-heading">1. Summary of Our Privacy Principles</h2>
+          <ul>
+            <li>
+              <strong>On-Device Processing First:</strong> Document text recognition (OCR), medical record extraction/summarization via Apple Intelligence, and voice-to-visit speech transcription run on your iPhone—not on third-party AI servers.
+            </li>
+            <li>
+              <strong>End-to-End Encrypted Cloud Sync:</strong> Data synced to your account (profile, records, attached files, visits, medications, medication logs, and manually entered vitals) is encrypted on your device before upload using keys stored only in your device Keychain.
+            </li>
+            <li>
+              <strong>Apple Health Stays Local:</strong> Vitals imported from Apple Health and Apple Watch are stored locally on your device and are not uploaded to Consulto&rsquo;s cloud servers.
+            </li>
+            <li>
+              <strong>No Advertising or Data Selling:</strong> We do not sell your personal or health data, display third-party ads, use advertising SDKs, or track you across third-party apps or websites.
+            </li>
+          </ul>
         </section>
 
         <section id="information-we-collect" aria-labelledby="information-we-collect-heading">
-          <h2 id="information-we-collect-heading">1. Information We Collect</h2>
-          <p>Depending on how you use Consulto, we may collect the following categories of information:</p>
+          <h2 id="information-we-collect-heading">2. Information We Collect and Process</h2>
+
+          <h3>A. Account &amp; Authentication Data</h3>
+          <p>When you create or sign in to a Consulto account, you may authenticate using:</p>
           <ul>
             <li>
-              <strong>Account Information:</strong> Your name, email address, profile details, and authentication identifiers when you create an account or sign in (such as email verification or single sign-on providers).
+              <strong>Sign in with Apple:</strong> We receive a unique Apple user identifier, and—if you choose to share them during initial sign-in—your name and email address (or Apple Private Relay email). We also process an Apple authorization code solely to support Apple token revocation if you permanently delete your account.
             </li>
             <li>
-              <strong>Service &amp; Consultation Data:</strong> Information, notes, prompts, attachments, schedules, or messages you intentionally submit or store within Consulto while using the Service.
-            </li>
-            <li>
-              <strong>Device &amp; Technical Data:</strong> Device model, operating system version, app version, language preference, crash logs, and basic diagnostic telemetry used to keep Consulto reliable and secure.
-            </li>
-            <li>
-              <strong>Notification Tokens:</strong> If you enable push notifications, a device push token so we can deliver reminders, updates, or session alerts you opt into.
-            </li>
-            <li>
-              <strong>Support Communications:</strong> Messages and details you voluntarily share when contacting our support or privacy team.
+              <strong>Phone Number (SMS One-Time Passcode):</strong> If you sign in with your mobile number, we collect and transmit your phone number solely to send verification codes and authenticate your account.
             </li>
           </ul>
+
+          <h3>B. Profile Information</h3>
+          <p>During profile setup or in Personal Information settings, you provide:</p>
+          <ul>
+            <li>First name and last name</li>
+            <li>Date of birth</li>
+            <li>Gender selection</li>
+            <li>Email address or mobile number associated with your sign-in method</li>
+            <li>Optional profile photo (avatar)</li>
+          </ul>
+
+          <h3>C. Health Records, Documents, and Photos</h3>
           <p>
-            <strong>What we do not collect:</strong> Consulto does not access your private contacts, photos, microphone, or precise GPS location unless you explicitly grant permission for a specific feature you choose to use.
+            You can add medical records such as prescriptions, lab reports, diagnostic scans, and discharge summaries along with metadata (title, doctor or test name, healthcare facility name, document date, record type, and summary).
           </p>
+          <ul>
+            <li>
+              <strong>Photos Library Access:</strong> When you open the record attachment platter or edit your profile photo, Consulto requests permission to access your Photos library to display recent photo thumbnails for quick selection or let you pick images via Apple&rsquo;s photo picker. Consulto only reads, imports, and encrypts the specific images you explicitly choose to attach. We never scan, index, or upload your broader photo library.
+            </li>
+            <li>
+              <strong>Camera Access:</strong> If you choose to photograph a physical prescription or report, Consulto accesses your camera solely to capture that image.
+            </li>
+            <li>
+              <strong>PDF &amp; File Picker:</strong> You may select PDF documents from your device&rsquo;s Files app to attach to a health record.
+            </li>
+          </ul>
+
+          <h3>D. Apple Health &amp; Apple Watch Data (HealthKit)</h3>
+          <p>
+            With your explicit permission, Consulto integrates with Apple Health (<code>HealthKit</code>) to help you view and track your vitals alongside your consultations:
+          </p>
+          <ul>
+            <li>
+              <strong>Data Read from Apple Health (including Apple Watch):</strong> Heart Rate, Resting Heart Rate, Walking Heart Rate Average, Heart Rate Variability (SDNN), Systolic and Diastolic Blood Pressure, Blood Glucose (with meal-time context where available), and Body Weight (Body Mass).
+            </li>
+            <li>
+              <strong>Data Written to Apple Health:</strong> When you manually log Heart Rate, Blood Pressure, Blood Glucose (including before-meal or after-meal context), or Body Weight inside Consulto, Consulto may save those readings to Apple Health if you have granted write permission.
+            </li>
+            <li>
+              <strong>Local-Only Storage of Imported Apple Health Data:</strong> Vitals fetched from Apple Health or Apple Watch are stored solely in your encrypted/app-private local database on your iPhone and are <strong>not</strong> synced to Consulto&rsquo;s cloud servers. Only vitals manually entered inside Consulto are encrypted and synced to your cloud vault.
+            </li>
+            <li>
+              <strong>Single-Account Binding &amp; Control:</strong> On a shared device, Apple Health connects to one Consulto account at a time. You can disconnect Apple Health in <strong>Settings &gt; Accounts</strong> or revoke read/write permissions at any time in <strong>iOS Settings &gt; Health &gt; Data Access &amp; Devices &gt; Consulto</strong>.
+            </li>
+            <li>
+              <strong>Strict HealthKit Use Commitments:</strong> In accordance with Apple&rsquo;s HealthKit guidelines, Consulto never uses Apple Health data for advertising, marketing, or use-based data mining, and never sells or discloses Apple Health data to data brokers, advertising platforms, or unauthorized third parties.
+            </li>
+          </ul>
+
+          <h3>E. On-Device Apple Intelligence &amp; OCR</h3>
+          <p>
+            When you attach images or PDFs to create a health record, Consulto uses Apple&rsquo;s on-device <strong>Vision</strong> text recognition, <strong>PDFKit</strong>, and <strong>Apple Intelligence (<code>FoundationModels</code>)</strong> on your iPhone (up to 3 attached images or PDF pages per extraction) to classify whether the document is a medical record and suggest fields such as doctor/test title, facility name, document date, record type, and a brief high-level clinical summary. All OCR and Apple Intelligence processing happens <strong>locally on your device</strong>; your documents and extracted text are not transmitted to external AI models or third-party servers for processing or AI training.
+          </p>
+
+          <h3>F. Voice Visit Creation (Microphone &amp; On-Device Speech Recognition)</h3>
+          <p>When you choose to describe an upcoming doctor visit by voice:</p>
+          <ul>
+            <li>
+              <strong>Microphone Access:</strong> Consulto records temporary audio on your device only while you actively record.
+            </li>
+            <li>
+              <strong>On-Device Transcription &amp; Extraction:</strong> Audio is transcribed on your device using Apple&rsquo;s Speech framework (<code>SpeechTranscriber</code> / <code>SpeechAnalyzer</code>), and structured visit fields (doctor name, appointment purpose, date/time, symptoms, questions, and notes) are extracted on-device using Apple Intelligence (<code>FoundationModels</code>).
+            </li>
+            <li>
+              <strong>Immediate Audio Deletion:</strong> Temporary audio files are deleted immediately after transcription completes or if you cancel recording. Audio recordings are never uploaded to our servers.
+            </li>
+          </ul>
+
+          <h3>G. Medications, Visits &amp; Reminders (Live Activities)</h3>
+          <p>
+            Consulto stores the medications, dosages, schedules, dose intake logs, upcoming/past doctor visits, symptoms, questions, and notes you enter. Medication reminders use Apple&rsquo;s local <strong>Live Activities (<code>ActivityKit</code>)</strong> to display upcoming and due doses on your Lock Screen and Dynamic Island. Consulto schedules these Live Activities locally on your device without sending your medication names or schedules to remote push notification servers.
+          </p>
+
+          <h3>H. Biometric Authentication (Face ID)</h3>
+          <p>
+            Consulto uses Apple&rsquo;s local authentication (<code>Face ID</code>, <code>Touch ID</code>, or device passcode) when you choose to reveal your vault <strong>Recovery Code</strong> in Settings. Biometric verification is handled entirely by iOS and the Secure Enclave; Consulto never receives, stores, or transmits your biometric data.
+          </p>
+
+          <h3>I. Device Trust, Network &amp; Technical Metadata</h3>
+          <ul>
+            <li>
+              <strong>Device Trust Metadata:</strong> To support end-to-end encrypted multi-device sync, Consulto generates and stores a random device identifier, a device public key (<code>Curve25519</code>), device trust status (<code>pending</code>, <code>trusted</code>, or <code>revoked</code>), a generic device model label (for example, <code>iPhone &bull; A1B2</code>), and activity timestamps (<code>created_at</code>, <code>approved_at</code>, <code>last_seen_at</code>, <code>revoked_at</code>).
+            </li>
+            <li>
+              <strong>Network &amp; Security Logs:</strong> When the app communicates with our authentication or sync infrastructure, standard network connection metadata (such as IP address and request timestamps) is processed transiently for authentication, rate limiting, abuse prevention, and service security.
+            </li>
+          </ul>
+        </section>
+
+        <section id="encryption-sync" aria-labelledby="encryption-sync-heading">
+          <h2 id="encryption-sync-heading">3. End-to-End Encryption, Storage &amp; Cloud Sync</h2>
+          <ul>
+            <li>
+              <strong>Device-Only Keys:</strong> When you set up your account, your device creates a 256-bit AES-GCM vault key and a device key pair stored in your iPhone&rsquo;s Keychain with <code>WhenUnlockedThisDeviceOnly</code> protection (excluded from iCloud Keychain and device backups).
+            </li>
+            <li>
+              <strong>Encrypted Cloud Sync (Supabase):</strong> We use <strong>Supabase</strong> to provide authentication, encrypted cloud database storage, and encrypted file storage. Before any profile, profile avatar, health record, attached document/image, visit, medication, medication log, or manually entered vital leaves your iPhone, it is encrypted on-device with AES-256-GCM. Our cloud infrastructure stores only encrypted ciphertext and associated metadata required to route and sync your encrypted items. Neither Consulto nor Supabase can read your decrypted health records or personal information.
+            </li>
+            <li>
+              <strong>Background Sync:</strong> Consulto uses iOS background processing tasks (<code>BGProcessingTask</code>) to synchronize pending encrypted changes when your device has network connectivity.
+            </li>
+            <li>
+              <strong>Device Approval &amp; Recovery Code:</strong> New devices signed in to your account cannot decrypt your cloud data until approved from an existing trusted device (via encrypted key wrapping) or unlocked locally using your <strong>Recovery Code</strong>. Your plaintext Recovery Code is never transmitted to our servers.
+            </li>
+          </ul>
         </section>
 
         <section id="how-we-use-info" aria-labelledby="how-we-use-info-heading">
-          <h2 id="how-we-use-info-heading">2. How We Use Information</h2>
-          <p>We process your information strictly for legitimate operational purposes:</p>
+          <h2 id="how-we-use-info-heading">4. How We Use Your Information</h2>
+          <p>We use the information described above strictly to:</p>
+          <ul>
+            <li>Authenticate your account and manage trusted devices;</li>
+            <li>Store, encrypt, organize, and synchronize your health records, visits, medications, and manually entered vitals across your approved devices;</li>
+            <li>Fetch and display your Apple Health / Apple Watch vitals and optionally write manually logged vitals back to Apple Health at your direction;</li>
+            <li>Provide on-device OCR, Apple Intelligence extraction, and voice-to-visit transcription features you initiate;</li>
+            <li>Display local medication reminders via Live Activities; and</li>
+            <li>Maintain security, prevent unauthorized access, and comply with applicable legal obligations.</li>
+          </ul>
+        </section>
+
+        <section id="data-sharing" aria-labelledby="data-sharing-heading">
+          <h2 id="data-sharing-heading">5. Data Sharing and Third-Party Processors</h2>
+          <p>We do not sell, rent, or trade your personal or health data. We share data only in the following limited circumstances:</p>
           <ul>
             <li>
-              <strong>Delivering the Service:</strong> Creating and authenticating your account, syncing your workspace across devices, and enabling core Consulto features.
+              <strong>Infrastructure Service Providers:</strong> We use <strong>Supabase</strong> (and, if you sign in via phone number, the SMS verification provider configured for authentication) solely to provide authentication, encrypted database hosting, and encrypted file storage under appropriate confidentiality and security safeguards.
             </li>
             <li>
-              <strong>Reliability &amp; Security:</strong> Detecting abuse, preventing unauthorized access, debugging crashes, and maintaining service availability.
+              <strong>International Processing:</strong> Encrypted vault data and account metadata may be hosted on Supabase cloud infrastructure located outside your country of residence. All synced health content remains protected by client-side end-to-end encryption and TLS in transit.
             </li>
             <li>
-              <strong>Essential Communications:</strong> Sending security notices, account confirmations, or important updates regarding these policies.
+              <strong>Apple Frameworks:</strong> Integrations with Sign in with Apple, Apple Health, Photos, Camera, Speech, Vision, and Apple Intelligence operate through Apple&rsquo;s iOS frameworks on your device subject to your iOS permissions and Apple&rsquo;s system privacy controls.
             </li>
             <li>
-              <strong>Legal Compliance:</strong> Meeting applicable legal obligations and enforcing our <a href="../terms/">Terms &amp; Conditions</a>.
+              <strong>Legal Compliance:</strong> We may disclose account-level information if required by applicable law, subpoena, or valid government request. Because your health vault is end-to-end encrypted, we cannot decrypt or produce readable copies of your encrypted health records or vault contents.
             </li>
           </ul>
         </section>
 
-        <section id="ai-and-automation" aria-labelledby="ai-and-automation-heading">
-          <h2 id="ai-and-automation-heading">3. Automated &amp; Smart Features</h2>
+        <section id="retention-deletion" aria-labelledby="retention-deletion-heading">
+          <h2 id="retention-deletion-heading">6. Data Retention and Deletion</h2>
+          <ul>
+            <li>
+              <strong>Retention:</strong> Your encrypted account data remains stored while your account is active so you can access and sync it across your devices. Local offline data created before signing in is associated with the first account you sign in with on that device.
+            </li>
+            <li>
+              <strong>Deleting Individual Items or Logging Out:</strong> You may delete individual records, files, visits, medications, or vitals inside the app at any time. Logging out or removing an account from <strong>Settings &gt; Accounts</strong> removes that account&rsquo;s local cached data and keys from your iPhone.
+            </li>
+            <li>
+              <strong>Permanent Account Deletion:</strong> You can permanently delete your account at any time in <strong>Settings &gt; Delete Account</strong>. Deleting your account permanently erases your authentication account, profile, encrypted cloud records, visits, medications, vitals, and stored files from Consulto&rsquo;s cloud servers and your iPhone. Deletion of active cloud account records begins immediately upon confirmation, and any residual encrypted backups are purged within routine backup retention cycles (typically within 30 days). Data previously written to <strong>Apple Health</strong> remains in Apple Health and can be managed directly in the Apple Health app.
+            </li>
+            <li>
+              <strong>Recovery Code Responsibility:</strong> Because we do not store your vault key or plaintext Recovery Code, losing access to all trusted devices without your Recovery Code means encrypted cloud data cannot be decrypted or recovered.
+            </li>
+          </ul>
+        </section>
+
+        <section id="children" aria-labelledby="children-heading">
+          <h2 id="children-heading">7. Children&rsquo;s Privacy</h2>
           <p>
-            Where Consulto provides smart search, summaries, recommendations, or automated assistance, your input is processed only to return the requested output to you. We do not use your private personal submissions to train public third-party advertising profiles.
+            Consulto is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction, such as 16 in certain regions), and we do not knowingly collect personal information directly from children. If you believe a child has provided personal data to us, please contact us at <a href="mailto:support.consulto@gmail.com">support.consulto@gmail.com</a> so we can delete the account.
           </p>
         </section>
 
         <section id="security" aria-labelledby="security-heading">
-          <h2 id="security-heading">4. Data Security &amp; Encryption</h2>
+          <h2 id="security-heading">8. Security</h2>
           <p>
-            We implement industry-standard technical and organizational safeguards to protect your data against unauthorized access, alteration, disclosure, or destruction:
-          </p>
-          <ul>
-            <li>
-              <strong>Encryption in Transit:</strong> All network communication between the Consulto app and our servers is encrypted via HTTPS/TLS.
-            </li>
-            <li>
-              <strong>Access Controls:</strong> Administrative access to production infrastructure is strictly limited, authenticated, and logged.
-            </li>
-            <li>
-              <strong>Credential Protection:</strong> Passwords and session tokens are hashed or encrypted using modern cryptographic standards.
-            </li>
-          </ul>
-          <p>
-            No online system can guarantee absolute security, so we encourage you to protect your login credentials and notify us promptly if you suspect unauthorized account activity.
-          </p>
-        </section>
-
-        <section id="third-parties" aria-labelledby="third-parties-heading">
-          <h2 id="third-parties-heading">5. Service Providers &amp; Sharing</h2>
-          <p>
-            We share information only with trusted infrastructure and service providers who act on our behalf under strict confidentiality and data-processing obligations—such as cloud hosting, authentication, email delivery, and crash diagnostics.
-          </p>
-          <p>
-            We may also disclose information if required to comply with applicable law, valid legal process, or to protect the rights, safety, and security of Consulto, our users, or the public.
-          </p>
-        </section>
-
-        <section id="retention-deletion" aria-labelledby="retention-deletion-heading">
-          <h2 id="retention-deletion-heading">6. Data Retention &amp; Deletion</h2>
-          <p>
-            We retain your personal data only for as long as your account remains active or as necessary to provide the Service, resolve disputes, and comply with legal obligations.
-          </p>
-          <p>
-            You may request deletion of your Consulto account and associated personal data at any time through the in-app account settings (where available) or by emailing <a href="mailto:privacy@consulto.app">privacy@consulto.app</a>. Upon verification, we will delete or anonymize your personal information within a reasonable timeframe, typically within 30 days, unless retention is required by law.
+            We implement technical and organizational safeguards including client-side AES-256-GCM authenticated encryption, Curve25519 device key wrapping, HKDF key derivation, device-only iOS Keychain storage, iOS file protection, TLS encryption in transit, and per-device trust revocation. However, no method of electronic transmission or storage is 100% secure, and you are responsible for protecting your device passcode, Face ID access, and Recovery Code.
           </p>
         </section>
 
         <section id="your-rights" aria-labelledby="your-rights-heading">
-          <h2 id="your-rights-heading">7. Your Privacy Rights</h2>
-          <p>Depending on your location (including under GDPR, UK GDPR, CCPA/CPRA, or Indian DPDP frameworks), you may have the right to:</p>
-          <ul>
-            <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
-            <li><strong>Correction:</strong> Request correction of inaccurate or incomplete personal data.</li>
-            <li><strong>Deletion:</strong> Request deletion of your personal information and account.</li>
-            <li><strong>Portability:</strong> Request your data in a structured, commonly used electronic format.</li>
-            <li><strong>Withdraw Consent:</strong> Withdraw optional permissions (such as notifications) at any time via your device or app settings.</li>
-          </ul>
-        </section>
-
-        <section id="international" aria-labelledby="international-heading">
-          <h2 id="international-heading">8. International Transfers</h2>
+          <h2 id="your-rights-heading">9. Your Privacy Rights</h2>
           <p>
-            Consulto may process and store data on servers located in regions outside your country of residence. Whenever personal data is transferred internationally, we apply appropriate safeguards in accordance with applicable data protection laws.
+            Depending on your location (including under laws such as GDPR, UK GDPR, CCPA/CPRA, or India&rsquo;s DPDP Act), you may have the right to access, correct, export, or delete your personal information, or withdraw consent for optional processing.
           </p>
-        </section>
-
-        <section id="children" aria-labelledby="children-heading">
-          <h2 id="children-heading">9. Children&rsquo;s Privacy</h2>
           <p>
-            Consulto is not intended for children under the age of 13 (or the minimum age of digital consent required in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal data to Consulto, please contact us so we can promptly remove it.
+            Because Consulto uses client-side end-to-end encryption, we cannot decrypt, view, modify, or export the contents of your encrypted health vault by email. You can access, edit, and delete your records, visits, medications, and vitals directly inside the Consulto app on an unlocked trusted device, disconnect Apple Health, revoke permissions in iOS Settings, or permanently delete your account. For account-level inquiries or deletion assistance, contact us at <a href="mailto:support.consulto@gmail.com">support.consulto@gmail.com</a>.
           </p>
         </section>
 
         <section id="updates" aria-labelledby="updates-heading">
           <h2 id="updates-heading">10. Changes to This Policy</h2>
           <p>
-            We may update this Privacy Policy periodically to reflect improvements to Consulto or changes in legal requirements. When we make material updates, we will revise the &ldquo;Last Updated&rdquo; date above and, where appropriate, notify you within the app or via email.
+            We may update this Privacy Policy from time to time to reflect changes in our app, technologies, or legal requirements. When we make material updates, we will update the Effective Date and Last Updated date above, publish the updated policy within the app (under <strong>Settings &gt; Privacy Policy</strong>), and notify you in the app or via email where required by applicable law.
           </p>
         </section>
 
         <section id="contact" aria-labelledby="contact-heading">
           <h2 id="contact-heading">11. Contact Us</h2>
           <p>
-            If you have questions, privacy requests, or concerns about this Privacy Policy or our data practices, please reach out to us:
+            If you have any questions, privacy requests, or concerns about this Privacy Policy, please contact us:
           </p>
           <div class="legal-callout">
-            <strong>Consulto Privacy Team</strong><br />
-            Email: <a href="mailto:privacy@consulto.app">privacy@consulto.app</a><br />
-            Support: <a href="mailto:support@consulto.app">support@consulto.app</a>
+            <strong>Consulto</strong><br />
+            Email: <a href="mailto:support.consulto@gmail.com">support.consulto@gmail.com</a>
           </div>
         </section>
       </article>
@@ -244,7 +337,7 @@
       <div class="legal-bottom-links">
         <a href="./">Privacy Policy</a>
         <a href="../terms/">Terms &amp; Conditions</a>
-        <a href="mailto:privacy@consulto.app">Contact</a>
+        <a href="mailto:support.consulto@gmail.com">Contact</a>
       </div>
     </footer>
 
