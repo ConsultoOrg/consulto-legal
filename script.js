@@ -174,11 +174,54 @@
     );
   };
 
+  const showLoading = (article) => {
+    const card = document.createElement('div');
+    card.className = 'legal-status-card';
+    card.setAttribute('role', 'status');
+    card.setAttribute('aria-live', 'polite');
+
+    const title = document.createElement('strong');
+    title.textContent = 'Loading document...';
+
+    const message = document.createElement('p');
+    message.textContent = 'Fetching the latest published version.';
+
+    card.append(title, message);
+    article.replaceChildren(card);
+  };
+
+  const showError = (article, onRetry) => {
+    const metaList = document.querySelector('.legal-metadata');
+    if (metaList) metaList.replaceChildren();
+
+    const tocList = document.querySelector('.legal-contents ul');
+    if (tocList) tocList.replaceChildren();
+
+    const card = document.createElement('div');
+    card.className = 'legal-status-card legal-status-card--error';
+    card.setAttribute('role', 'alert');
+
+    const title = document.createElement('strong');
+    title.textContent = 'Unable to load document';
+
+    const message = document.createElement('p');
+    message.textContent = "We couldn't fetch this document right now. Please try again later.";
+
+    const retryBtn = document.createElement('button');
+    retryBtn.type = 'button';
+    retryBtn.className = 'legal-retry-btn';
+    retryBtn.textContent = 'Try Again';
+    retryBtn.addEventListener('click', onRetry);
+
+    card.append(title, message, retryBtn);
+    article.replaceChildren(card);
+  };
+
   const loadLegalDocument = async () => {
     const article = document.querySelector('article[data-legal-slug]');
-    if (!article || !SUPABASE_ANON_KEY || SUPABASE_ANON_KEY.includes('PASTE_YOUR_')) {
-      return;
-    }
+    if (!article) return;
+
+    showLoading(article);
 
     const slug = article.getAttribute('data-legal-slug');
     const endpoint =
@@ -203,7 +246,9 @@
 
       const rows = await response.json();
       const doc = Array.isArray(rows) ? rows[0] : null;
-      if (!doc || !doc.body_markdown) return;
+      if (!doc || !doc.body_markdown) {
+        throw new Error('No published legal document found.');
+      }
 
       const tocItems = renderMarkdownIntoArticle(article, doc.body_markdown);
       updateMetadata(doc);
@@ -211,7 +256,8 @@
       initTocObserver();
       updateProgress();
     } catch (err) {
-      console.warn('Could not load legal document from Supabase; using fallback HTML.', err);
+      console.warn('Could not load legal document from Supabase.', err);
+      showError(article, loadLegalDocument);
     }
   };
 

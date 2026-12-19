@@ -415,6 +415,65 @@ button:focus-visible {
   color: var(--ink);
 }
 
+.legal-status-card {
+  padding: 1.5rem 1.4rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  color: var(--ink-secondary);
+}
+
+.legal-status-card strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.legal-status-card p {
+  margin: 0.45rem 0 0;
+  color: var(--ink-muted);
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.legal-status-card--error {
+  border-left: 4px solid #dc2626;
+  background: #fef2f2;
+}
+
+.legal-status-card--error strong {
+  color: #991b1b;
+}
+
+.legal-status-card--error p {
+  color: #7f1d1d;
+}
+
+.legal-retry-btn {
+  margin-top: 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0.45rem 1.05rem;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: #991b1b;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.legal-retry-btn:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+}
+
 .legal-bottom {
   display: flex;
   flex-wrap: wrap;
